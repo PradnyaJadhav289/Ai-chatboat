@@ -1,0 +1,15 @@
+# Node modules
+node_modules/
+
+# Python
+venv/
+__pycache__/
+
+# Environment files
+.env
+
+# Vite
+dist/
+
+# OS
+.DS_Store
